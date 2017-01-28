@@ -8,10 +8,10 @@ draw a simplified POTS schematic illustrating?
 1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
 1. 48V current-loop detect (said to supply 50V). 
-1.1. 42.6V - 52.5V
+  1. 42.6V - 52.5V
 1. Off-hook drops V to 3-9V (or 4-15V.
-1.1. Off-hook is 15-20milliamps, or 12-80mA. >10mA to detect 
-1.1.  ~180ohm, or ~200ohm
+  1. Off-hook is 15-20milliamps, or 12-80mA. >10mA to detect 
+  1.  ~180ohm, or ~200ohm
 1. on-hook is "several mega-ohms"
 
 * Should be a current loop detect. Aka, DC bias vs ring?
@@ -32,7 +32,7 @@ draw a simplified POTS schematic illustrating?
 3. 300 to 3300 Hz. alt 180-3.2kHz
 4. Signal to Noise: Approximately 45 dB
 5. Signal Levels: -9 dBm average speech across tip/ring. Speech peaks out to +4 dBm
-1.1. when  measured  at  600  ohm,  integrated  over  the  VF  band  and averaged over 3 seconds
+  1. when  measured  at  600  ohm,  integrated  over  the  VF  band  and averaged over 3 seconds
 5. full duplex, balanced bi-directional audio
 5. "two wire to four wire hybrid circuit which converts the pair into separate transmit and receive audio paths". "... ICS ..."
 5. see table-2 in the reference above for impedence. reference is 600ohms
