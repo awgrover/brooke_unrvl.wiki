@@ -5,7 +5,8 @@ draw a simplified POTS schematic illustrating?
 ## On/Off Hook
 1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
-1. 48V current-loop detect. Off-hook drops V to 3-9V.
+1. 48V current-loop detect (said to supply 50V). Off-hook drops V to 3-9V.
+1.1. 42.6V - 52.5V
 1. Off-hook is 15-20milliamps, ~180ohm
 
 * Should be a current loop detect. Aka, DC bias vs ring?
@@ -19,9 +20,13 @@ draw a simplified POTS schematic illustrating?
 * freq? volume?
 
 ## Microphone
-1. said to be around 9600 baud equivalent
+1. said to be around 9600 baud equivalent: 8kHz sampling to digital. 8 bit mulaw nonlinear coding which yields about 12 bits of dynamic range
 2. archetype is carbon powder mic
-3. 300 to 3300 Hz
+3. 300 to 3300 Hz. alt 180-3.2kHz
+4. Signal to Noise: Approximately 45 dB
+5. Signal Levels: -9 dBm average speech across tip/ring. Speech peaks out to +4 dBm
+5. full duplex, balanced bi-directional audio
+5. "two wire to four wire hybrid circuit which converts the pair into separate transmit and receive audio paths". "... ICS ..."
 
 * specs?
 * mic to "line"?
@@ -40,7 +45,7 @@ draw a simplified POTS schematic illustrating?
 * Typical pattern?
 
 ## Ring
-30V+ AC, ~30Hz. The trimline needed 45V at about 2A.
+The trimline needed 45V at about 2A.
 
 Mechanical relays are just barely fast enough, and have significant reverse EM.
 
@@ -84,10 +89,13 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 6. A terminating resister at the end of the bus
 6. 10meter max cord to phone!
 6. PBX should provide an additional 200-400 ohms "to protect from short circuits and decouple the audio signals."
+6. central to curb is 22AWG
 
 * AWG?
 * Wiring spec: V/A?
 
 ## Physical Handset
 1. often 4P4C (usu. 2C) RJ9/RJ10/RJ22
+
 ## Various Euro variations (French, British)
+* canada 42.5 to 52.5 Vdc, euro 50 Vdc, japan 48 Vdc, AUS 48 Vdc 
