@@ -3,9 +3,10 @@
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
+1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
 
-* Should be a current loop detect. Normally open (on-hook). Aka, DC bias vs ring?
+* Should be a current loop detect. Aka, DC bias vs ring?
 * What is the current-loop detect voltage? Amperage?
 * How do you convert current to digital (on/off in this case)? Just a transistor.
 * Spec of off-hook durations? Side-effects (operator)?
