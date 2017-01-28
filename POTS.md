@@ -1,13 +1,18 @@
 # POTS Elements/Specs
 
+[POTS reference](http://www.hermonlabs.com/products/innerData/pdf/Analog%20Telephony%20Overview.pdf)
+
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
 1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
-1. 48V current-loop detect (said to supply 50V). Off-hook drops V to 3-9V.
+1. 48V current-loop detect (said to supply 50V). 
 1.1. 42.6V - 52.5V
-1. Off-hook is 15-20milliamps, ~180ohm
+1. Off-hook drops V to 3-9V (or 4-15V.
+1.1. Off-hook is 15-20milliamps, or 12-80mA. >10mA to detect 
+1.1.  ~180ohm, or ~200ohm
+1. on-hook is "several mega-ohms"
 
 * Should be a current loop detect. Aka, DC bias vs ring?
 * What is the current-loop detect voltage? Amperage?
@@ -16,8 +21,10 @@ draw a simplified POTS schematic illustrating?
 
 ## Dial Tone
 1. At off-hook
-
-* freq? volume?
+1. one or two frequency components in the  300  to  500  Hz  range  
+2. with  the  levels  ranging  from  -36  dBm0  to  0  dBm0.  
+3. Usually  the  dial  tones  are  continuous. 
+4. dial-tone removed at dialing.
 
 ## Microphone
 1. said to be around 9600 baud equivalent: 8kHz sampling to digital. 8 bit mulaw nonlinear coding which yields about 12 bits of dynamic range
@@ -25,8 +32,10 @@ draw a simplified POTS schematic illustrating?
 3. 300 to 3300 Hz. alt 180-3.2kHz
 4. Signal to Noise: Approximately 45 dB
 5. Signal Levels: -9 dBm average speech across tip/ring. Speech peaks out to +4 dBm
+1.1. when  measured  at  600  ohm,  integrated  over  the  VF  band  and averaged over 3 seconds
 5. full duplex, balanced bi-directional audio
 5. "two wire to four wire hybrid circuit which converts the pair into separate transmit and receive audio paths". "... ICS ..."
+5. see table-2 in the reference above for impedence. reference is 600ohms
 
 * specs?
 * mic to "line"?
@@ -60,7 +69,7 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * How to detect off-hook during ring? How to prevent ring through speaker?
 * No protective circuit for ring through handset?
 
-## Dial, Pulse
+## Dialing, Pulse
 1. 60/40ms on/off duty cycle. "0" is 10 pulses.
 2. 100ms between trains
 3. As off/on hook.
@@ -68,9 +77,10 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 * Should be mechanically disconnected by handset on-hook?
 
-## Dial, Tone
+## Dialing, Tone
 1. DTMF
 2. 4x4 + 4x1 hidden for in-band signaling.
+3. maximum limit for DTMF signal power is 0 dBm, 
 
 * Simple DTMF detect & generate for arduino?
 
@@ -99,3 +109,5 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 ## Various Euro variations (French, British)
 * canada 42.5 to 52.5 Vdc, euro 50 Vdc, japan 48 Vdc, AUS 48 Vdc 
+* patterned dial-tones in some countries
+* euro/AUS different impendence (~200ohm)
