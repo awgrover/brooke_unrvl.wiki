@@ -1,0 +1,1 @@
+use a DAA, e.g. http://www.cermetek.com/catalog/Telephone-Line-Interface/DataSheet/CH1817_607-0007.pdf if you really want to talk to the phone-system, i.e. emulate a phone.
