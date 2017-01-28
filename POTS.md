@@ -43,7 +43,10 @@ draw a simplified POTS schematic illustrating?
 
 ## Speaker
 1. 300 to 3300 Hz
+1. Sidetone (hearing yourself)
+1. THD should not exceed 7% 
 
+* how do we limit the signal level, esp out-of-band (up to 6MHz!)
 * Speaker specs?
 * V levels? Amperages?
 * +/- ?
@@ -59,8 +62,9 @@ The trimline needed 45V at about 2A.
 Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 1. PBX must not ring when off hook!
-1. 90V AC rms
-1. 20Hz (interrupted for pattern)
+1. 90V AC rms. or 25-150 VRMS. "The ring voltage is hazardous."
+  1. 20Hz (interrupted for pattern)
+  1. or 15-70Hz, 2-8sec pauses.
 
 * Amperage?
 * What is "ring equivalence" (amperage)?
@@ -69,8 +73,11 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * How to detect off-hook during ring? How to prevent ring through speaker?
 * No protective circuit for ring through handset?
 
+## Busy Tone
+1. 420 Hz + 620 Hz, with 0.5 s on 0.5 s off cadence and the level from -52 dBm0 to - 20 dBm0
+
 ## Dialing, Pulse
-1. 60/40ms on/off duty cycle. "0" is 10 pulses.
+1. 40/60% make/break. 10 pulse-per-second. so, ==ms. "0" is 10 pulses.
 2. 100ms between trains
 3. As off/on hook.
 4. Anti-tinkle for the ringer (a cap I think).
@@ -79,7 +86,7 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 ## Dialing, Tone
 1. DTMF
-2. 4x4 + 4x1 hidden for in-band signaling.
+2. 4x4 (4x1 hidden for in-band signaling).
 3. maximum limit for DTMF signal power is 0 dBm, 
 
 * Simple DTMF detect & generate for arduino?
