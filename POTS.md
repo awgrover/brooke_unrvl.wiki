@@ -75,8 +75,11 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 5. Solid core
 6. Maximum 1700 ohms for the loop (shorted), 18k ft at 24 gauge.
 6. five-nines (99.999%) up-time. 5 minutes down per year (dial-tone at off-hook)
+6. 6P6C is RJ25
 
 * AWG?
 * Wiring spec: V/A?
 
+## Physical Handset
+1. often 4P4C (usu. 2C) RJ9/RJ10/RJ22
 ## Various Euro variations (French, British)
