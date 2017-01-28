@@ -1,5 +1,7 @@
 # POTS Elements/Specs
 
+![bob](https://en.wikipedia.org/wiki/File:Rj25_connector.jpg)
+
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
