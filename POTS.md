@@ -1,6 +1,6 @@
 # POTS Elements/Specs
 
-![](https://en.wikipedia.org/wiki/File:Rj25_connector.jpg)
+![bob](https://en.wikipedia.org/wiki/File:Rj25_connector.jpg)
 
 draw a simplified POTS schematic illustrating?
 
