@@ -17,4 +17,12 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * What is "ring equivalence" (amperage)?
 * What can we use instead?
 
+## Physical
+RJ11 4 wire.
+
+1. Inner 2 wires are standard pots.
+2. Outer 2 wires are 2nd line or custom.
+3. "straight through"
+4. No polarity. Multiplexed signals.
+
 
