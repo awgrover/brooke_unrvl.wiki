@@ -1,6 +1,6 @@
 # POTS Elements/Specs
 
-draw a simplified POTS phone illustrating?
+draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
 Should be a current loop detect. Normally open (on-hook).
