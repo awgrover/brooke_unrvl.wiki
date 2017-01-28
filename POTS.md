@@ -5,24 +5,31 @@ draw a simplified POTS schematic illustrating?
 ## On/Off Hook
 1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
+1. 48V current-loop detect
 
 * Should be a current loop detect. Aka, DC bias vs ring?
 * What is the current-loop detect voltage? Amperage?
 * How do you convert current to digital (on/off in this case)? Just a transistor.
 * Spec of off-hook durations? Side-effects (operator)?
 
+## Dial Tone
+1. At off-hook
+
+* freq? volume?
+
 ## Microphone
 1. said to be around 9600 baud equivalent
 2. archetype is carbon powder mic
+3. 300 to 3300 Hz
 
 * specs?
 * mic to "line"?
 * Power? interaction with other multiplexing?
 
 ## Speaker
+1. 300 to 3300 Hz
 
 * Speaker specs?
-* frequency range?
 * V levels? Amperages?
 * +/- ?
 
@@ -67,6 +74,7 @@ RJ11 4 wire.
 3. "straight through"
 4. No polarity. Multiplexed signals.
 5. Solid core
+6. Maximum 1700 ohms for the loop (shorted), 18k ft at 24 gauge.
 
 * AWG?
 * Wiring spec: V/A?
