@@ -12,10 +12,12 @@ draw a simplified POTS schematic illustrating?
 1. Off-hook drops V to 3-9V (or 4-15V.
   1. Off-hook is 15-20milliamps, or 12-80mA. >10mA to detect 
   1.  ~180ohm, or ~200ohm
-1. on-hook is "several mega-ohms"
+1. on-hook is "several mega-ohms". 0.5mA, <400ms fall-time at on-hook
+1. max rise times: 20ms @ 230Ohm loop, 30ms @ 3.2kOhm, 400ms for larger.
+1. DC bias on the ring.
+1. phone should not release the line till >400ms on-hook
+1. do not transmit any info <2sec going off-hook
 
-* Should be a current loop detect. Aka, DC bias vs ring?
-* What is the current-loop detect voltage? Amperage?
 * How do you convert current to digital (on/off in this case)? Just a transistor.
 * Spec of off-hook durations? Side-effects (operator)?
 
@@ -65,6 +67,9 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 1. 90V AC rms. or 25-150 VRMS. "The ring voltage is hazardous."
   1. 20Hz (interrupted for pattern)
   1. or 15-70Hz, 2-8sec pauses.
+1. The caller hears a "progress singal" or "ringback"
+1. 1 ringer equiv: 1.6kOhm (ac impedence) at 15-68Hz, 40-150VRMS)
+  1. 5 REN max
 
 * Amperage?
 * What is "ring equivalence" (amperage)?
@@ -81,6 +86,7 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 2. 100ms between trains
 3. As off/on hook.
 4. Anti-tinkle for the ringer (a cap I think).
+5. off-hook to start dial: may need >3secs.
 
 * Should be mechanically disconnected by handset on-hook?
 
@@ -110,6 +116,9 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 * AWG?
 * Wiring spec: V/A?
+
+## Misc
+1. POTS caller-id might be sent via dtmf between rings.
 
 ## Physical Handset
 1. often 4P4C (usu. 2C) RJ9/RJ10/RJ22
