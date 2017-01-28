@@ -2,6 +2,8 @@
 
 Google search: POTS phone specification
 
+Also: arduino connecting to telephone
+
 [POTS reference](http://www.hermonlabs.com/products/innerData/pdf/Analog%20Telephony%20Overview.pdf)
 
 draw a simplified POTS schematic illustrating?
