@@ -5,7 +5,7 @@ draw a simplified POTS schematic illustrating?
 ## On/Off Hook
 1. If off hook too long, loud alarm sound.
 
-* Should be a current loop detect. Normally open (on-hook).
+* Should be a current loop detect. Normally open (on-hook). Aka, DC bias vs ring?
 * What is the current-loop detect voltage? Amperage?
 * How do you convert current to digital (on/off in this case)? Just a transistor.
 * Spec of off-hook durations? Side-effects (operator)?
@@ -32,6 +32,19 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * What is "ring equivalence" (amperage)?
 * What can we use instead?
 * Ring patterns?
+* How to detect off-hook during ring? How to prevent ring through speaker?
+
+## Dial, Pulse
+1. 60/40ms on/off duty cycle. "0" is 10 pulses.
+2. 100ms between trains
+3. As off/on hook.
+4. Anti-tinkle for the ringer (a cap I think).
+* Should be mechanically disconnected by handset on-hook?
+
+## Dial, Tone
+1. DTMF
+2. 4x4 + 4x1 hidden for in-band signaling.
+* Simple DTMF detect & generate for arduino?
 
 ## Physical
 RJ11 4 wire.
@@ -40,5 +53,8 @@ RJ11 4 wire.
 2. Outer 2 wires are 2nd line or custom.
 3. "straight through"
 4. No polarity. Multiplexed signals.
+5. Solid core
+* AWG?
+* Wiring spec: V/A?
 
-
+## Various Euro variations (French, British)
