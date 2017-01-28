@@ -1,7 +1,5 @@
 # POTS Elements/Specs
 
-![bob](https://en.wikipedia.org/wiki/File:Rj25_connector.jpg)
-
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
@@ -69,6 +67,7 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * Simple DTMF detect & generate for arduino?
 
 ## Physical
+1. See [6P6C Pinouts](https://en.wikipedia.org/wiki/File:Rj25_connector.jpg)
 1. 6P4C for RJ14, 6P2C for Rj11. 4 wire is technically 6P4C for RJ14. [https://en.wikipedia.org/wiki/Registered_jack]
 1. Inner 2 wires are standard pots.
 2. Outer 2 wires are 2nd line or custom.
