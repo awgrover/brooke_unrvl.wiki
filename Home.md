@@ -1,3 +1,3 @@
 [[POTS]]
 
-[Hardware Design|Hardware Design]
+[[Hardware Design]]
