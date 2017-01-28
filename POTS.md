@@ -67,14 +67,14 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * Simple DTMF detect & generate for arduino?
 
 ## Physical
-RJ11 4 wire.
-
+1. RJ11 4 wire. [https://en.wikipedia.org/wiki/Registered_jack]
 1. Inner 2 wires are standard pots.
 2. Outer 2 wires are 2nd line or custom.
 3. "straight through"
 4. No polarity. Multiplexed signals.
 5. Solid core
 6. Maximum 1700 ohms for the loop (shorted), 18k ft at 24 gauge.
+6. five-nines (99.999%) up-time. 5 minutes down per year (dial-tone at off-hook)
 
 * AWG?
 * Wiring spec: V/A?
