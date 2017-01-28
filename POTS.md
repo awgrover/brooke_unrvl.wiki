@@ -5,7 +5,8 @@ draw a simplified POTS schematic illustrating?
 ## On/Off Hook
 1. Normally open (on-hook)
 1. If off hook too long, loud alarm sound.
-1. 48V current-loop detect
+1. 48V current-loop detect. Off-hook drops V to 3-9V.
+1. Off-hook is 15-20milliamps, ~180ohm
 
 * Should be a current loop detect. Aka, DC bias vs ring?
 * What is the current-loop detect voltage? Amperage?
@@ -44,8 +45,10 @@ draw a simplified POTS schematic illustrating?
 Mechanical relays are just barely fast enough, and have significant reverse EM.
 
 1. PBX must not ring when off hook!
+1. 90V AC rms
+1. 20Hz (interrupted for pattern)
 
-* What Voltage is spec? Amperage?
+* Amperage?
 * What is "ring equivalence" (amperage)?
 * What can we use instead?
 * Ring patterns?
@@ -72,11 +75,15 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 1. Inner 2 wires are standard pots.
 2. Outer 2 wires are 2nd line or custom.
 3. "straight through"
-4. No polarity. Multiplexed signals.
+4. 3 is ring "-", 4 is tip "+". Spec is "polarity may be reversed".
 5. Solid core
 6. Maximum 1700 ohms for the loop (shorted), 18k ft at 24 gauge.
 6. five-nines (99.999%) up-time. 5 minutes down per year (dial-tone at off-hook)
 6. 6P6C is RJ25
+6. Bus style for multi-"extensions". <1meter to the jack, for "stubs" off the bus.
+6. A terminating resister at the end of the bus
+6. 10meter max cord to phone!
+6. PBX should provide an additional 200-400 ohms "to protect from short circuits and decouple the audio signals."
 
 * AWG?
 * Wiring spec: V/A?
