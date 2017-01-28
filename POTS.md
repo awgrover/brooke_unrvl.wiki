@@ -10,8 +10,14 @@ draw a simplified POTS schematic illustrating?
 * How do you convert current to digital (on/off in this case)? Just a transistor.
 * Spec of off-hook durations? Side-effects (operator)?
 
-## Normal Voice out
+## Microphone
 1. said to be around 9600 baud equivalent
+2. archetype is carbon powder mic
+* specs?
+* mic to "line"?
+* Power? interaction with other multiplexing?
+
+## Speaker
 
 * Speaker specs?
 * frequency range?
@@ -28,11 +34,14 @@ draw a simplified POTS schematic illustrating?
 
 Mechanical relays are just barely fast enough, and have significant reverse EM.
 
+1. PBX must not ring when off hook!
+
 * What Voltage is spec? Amperage?
 * What is "ring equivalence" (amperage)?
 * What can we use instead?
 * Ring patterns?
 * How to detect off-hook during ring? How to prevent ring through speaker?
+* No protective circuit for ring through handset?
 
 ## Dial, Pulse
 1. 60/40ms on/off duty cycle. "0" is 10 pulses.
