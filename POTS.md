@@ -67,7 +67,7 @@ Mechanical relays are just barely fast enough, and have significant reverse EM.
 * Simple DTMF detect & generate for arduino?
 
 ## Physical
-1. RJ11 4 wire. [https://en.wikipedia.org/wiki/Registered_jack]
+1. 6P4C for RJ14, 6P2C for Rj11. 4 wire is technically 6P4C for RJ14. [https://en.wikipedia.org/wiki/Registered_jack]
 1. Inner 2 wires are standard pots.
 2. Outer 2 wires are 2nd line or custom.
 3. "straight through"
