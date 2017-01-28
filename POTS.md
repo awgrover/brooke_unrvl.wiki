@@ -9,9 +9,10 @@ draw a simplified POTS schematic illustrating?
 1. If off hook too long, loud alarm sound.
 1. 48V current-loop detect (said to supply 50V). 
   1. 42.6V - 52.5V
-1. Off-hook drops V to 3-9V (or 4-15V.
+1. Off-hook drops V to 3-9V (or 4-15V, or 6-8V).
   1. Off-hook is 15-20milliamps, or 12-80mA. >10mA to detect 
   1.  ~180ohm, or ~200ohm
+  1. "one in each wire"
 1. on-hook is "several mega-ohms". 0.5mA, <400ms fall-time at on-hook
 1. max rise times: 20ms @ 230Ohm loop, 30ms @ 3.2kOhm, 400ms for larger.
 1. DC bias on the ring.
@@ -30,18 +31,24 @@ draw a simplified POTS schematic illustrating?
 
 ## Microphone
 1. said to be around 9600 baud equivalent: 8kHz sampling to digital. 8 bit mulaw nonlinear coding which yields about 12 bits of dynamic range
+1. "balanced"
 2. archetype is carbon powder mic
 3. 300 to 3300 Hz. alt 180-3.2kHz
 4. Signal to Noise: Approximately 45 dB
 5. Signal Levels: -9 dBm average speech across tip/ring. Speech peaks out to +4 dBm
   1. when  measured  at  600  ohm,  integrated  over  the  VF  band  and averaged over 3 seconds
 5. full duplex, balanced bi-directional audio
-5. "two wire to four wire hybrid circuit which converts the pair into separate transmit and receive audio paths". "... ICS ..."
+5. a "hybrid": "two wire to four wire hybrid circuit which converts the pair into separate transmit and receive audio paths". "... ICS ..."
 5. see table-2 in the reference above for impedence. reference is 600ohms
 
 * specs?
 * mic to "line"?
 * Power? interaction with other multiplexing?
+
+## "Phone Patch"
+for tapping/injecting audio at the phone
+
+see [interfacing audio and pots](http://www.rane.com/note150.html)
 
 ## Speaker
 1. 300 to 3300 Hz
