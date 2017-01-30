@@ -6,6 +6,8 @@ Also: arduino connecting to telephone
 
 [POTS reference](http://www.hermonlabs.com/products/innerData/pdf/Analog%20Telephony%20Overview.pdf)
 
+Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html)
+
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
