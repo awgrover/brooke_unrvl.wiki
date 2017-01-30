@@ -8,7 +8,7 @@ Also: arduino connecting to telephone
 
 Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html) [and](http://www.epanorama.net/links/telephone.html)
 
-alleged AVR based [project](http://people.ece.cornell.edu/land/courses/ece4760/)
+microcontroller controlled [circuit](http://www.joes.com/intercom/circuit.html) (but for intercom style)
 
 draw a simplified POTS schematic illustrating?
 
