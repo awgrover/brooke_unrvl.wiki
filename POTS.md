@@ -35,6 +35,7 @@ draw a simplified POTS schematic illustrating?
 
 ## Microphone
 [[Carbon Microphone]]
+
 1. said to be around 9600 baud equivalent: 8kHz sampling to digital. 8 bit mulaw nonlinear coding which yields about 12 bits of dynamic range
 1. "balanced"
 2. archetype is carbon powder mic
