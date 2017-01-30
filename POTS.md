@@ -6,7 +6,7 @@ Also: arduino connecting to telephone
 
 [POTS reference](http://www.hermonlabs.com/products/innerData/pdf/Analog%20Telephony%20Overview.pdf)
 
-Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html)
+Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html) [and](http://www.epanorama.net/links/telephone.html)
 
 alleged AVR based [project](http://people.ece.cornell.edu/land/courses/ece4760/)
 
