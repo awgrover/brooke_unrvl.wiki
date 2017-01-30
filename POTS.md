@@ -8,7 +8,7 @@ Also: arduino connecting to telephone
 
 Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html) [and](http://www.epanorama.net/links/telephone.html)
 
-microcontroller controlled [circuit](http://www.joes.com/intercom/circuit.html) (but for intercom style)
+microcontroller controlled [circuit](http://www.joes.com/intercom/circuit.html) (but for intercom style). Also, [older](http://techdoc.kvindesland.no/radio/ymse3/20081009163935804.pdf) but pbx
 
 draw a simplified POTS schematic illustrating?
 
