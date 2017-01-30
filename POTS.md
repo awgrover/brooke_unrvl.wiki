@@ -8,6 +8,8 @@ Also: arduino connecting to telephone
 
 Lots of [detail](http://www.epanorama.net/circuits/teleinterface.html)
 
+alleged AVR based [project](http://people.ece.cornell.edu/land/courses/ece4760/)
+
 draw a simplified POTS schematic illustrating?
 
 ## On/Off Hook
